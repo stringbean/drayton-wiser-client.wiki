@@ -1,8 +1,5 @@
-### General
-* [Home](Home)
+* [[Home]]
 
-### API
-* [Overview](Wiser-HeatHub-API)
-
-#### Models
-* [Room](Room-API-Model)
+### [HeatHub API](Wiser-HeatHub-API)
+* Models:
+  * [Room](Room-API-Model)
